@@ -1,0 +1,5 @@
+- Künstler (kuenstler): kuenstler_name[string/text], genre[lookup/select], herkunftsland[string/text], gruendungsjahr[number], webseite[string/url], beschreibung[string/textarea], bild[file]
+- CD-Katalog (cd_katalog): cd_titel[string/text], kuenstler_ref[applookup/select], erscheinungsjahr[number], label[string/text], cd_genre[lookup/select], anzahl_tracks[number], laufzeit[string/text], zustand[lookup/radio], kaufdatum[date/date], kaufpreis[number], barcode[string/text], cover[file], kommentar[string/textarea]
+  → kuenstler_ref links to app_id 69e88971f7e38233ae3158da
+- Titelliste (titelliste): cd_ref[applookup/select], tracknummer[number], track_titel[string/text], dauer[string/text], komponist[string/text], texter[string/text], track_kommentar[string/textarea]
+  → cd_ref links to app_id 69e88975a10bc7d3dc08a8e5

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kuenstler",
+      "app_id": "69e88971f7e38233ae3158da",
+      "path": "/rest/apps/69e88971f7e38233ae3158da/records",
+      "allowed_fields": [
+        "kuenstler_name",
+        "genre",
+        "herkunftsland",
+        "gruendungsjahr",
+        "webseite",
+        "beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Künstler — Formular"
+    },
+    {
+      "entity": "cd_katalog",
+      "app_id": "69e88975a10bc7d3dc08a8e5",
+      "path": "/rest/apps/69e88975a10bc7d3dc08a8e5/records",
+      "allowed_fields": [
+        "cd_titel",
+        "erscheinungsjahr",
+        "label",
+        "cd_genre",
+        "anzahl_tracks",
+        "laufzeit",
+        "zustand",
+        "kaufdatum",
+        "kaufpreis",
+        "barcode",
+        "kommentar"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "CD-Katalog — Formular"
+    },
+    {
+      "entity": "titelliste",
+      "app_id": "69e88976a82fe5690592689e",
+      "path": "/rest/apps/69e88976a82fe5690592689e/records",
+      "allowed_fields": [
+        "tracknummer",
+        "track_titel",
+        "dauer",
+        "komponist",
+        "texter",
+        "track_kommentar"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Titelliste — Formular"
+    }
+  ]
+}

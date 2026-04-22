@@ -1,10 +1,10 @@
 import { HashRouter, Routes, Route } from 'react-router-dom';
+import { lazy, Suspense } from 'react';
 import { ActionsProvider } from '@/context/ActionsContext';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import KuenstlerPage from '@/pages/KuenstlerPage';
 import CdKatalogPage from '@/pages/CdKatalogPage';
@@ -15,6 +15,7 @@ import PublicFormTitelliste from '@/pages/public/PublicForm_Titelliste';
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const CdErfassenPage = lazy(() => import('@/pages/intents/CdErfassenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -30,12 +31,13 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="kuenstler" element={<KuenstlerPage />} />
                 <Route path="cd-katalog" element={<CdKatalogPage />} />
                 <Route path="titelliste" element={<TitellistePage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/cd-erfassen" element={<Suspense fallback={null}><CdErfassenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>

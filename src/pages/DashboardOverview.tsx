@@ -148,6 +148,18 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Workflow Navigation */}
+      <div>
+        <a href="#/intents/cd-erfassen" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+          <IconDisc size={24} className="text-primary shrink-0" />
+          <div className="min-w-0 flex-1">
+            <div className="font-semibold text-foreground">CD vollständig erfassen</div>
+            <div className="text-sm text-muted-foreground truncate">Künstler wählen → CD anlegen → Tracks erfassen</div>
+          </div>
+          <IconChevronRight size={20} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* KPI Row */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <StatCard
